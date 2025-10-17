@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kumar Shubham | Business & Systems Analysis Specialist</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* light gray */
+        }
+        .sun-yellow { color: #FDB813; }
+        .sun-yellow-bg { background-color: #FDB813; }
+        .sun-blue { color: #0033A0; }
+        .sun-blue-bg { background-color: #0033A0; }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            transform: translateX(-50%);
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #e2e8f0;
+        }
+        .timeline-item {
+            position: relative;
+            width: 50%;
+        }
+        .timeline-item:nth-child(odd) {
+            padding-right: 2rem;
+            text-align: right;
+        }
+        .timeline-item:nth-child(even) {
+            left: 50%;
+            padding-left: 2rem;
+            text-align: left;
+        }
+        .timeline-dot {
+            content: '';
+            position: absolute;
+            top: 1rem;
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            background-color: #FDB813;
+            border: 2px solid #0033A0;
+        }
+        .timeline-item:nth-child(odd) .timeline-dot {
+            right: -8px;
+        }
+        .timeline-item:nth-child(even) .timeline-dot {
+            left: -8px;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background-color: #FDB813;
+            margin: 8px auto 0;
+            border-radius: 2px;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <header class="bg-white/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold sun-blue">
+                KS
+            </div>
+            <div class="hidden md:flex space-x-8 items-center">
+                <a href="#about" class="text-gray-600 hover:sun-yellow transition duration-300">About</a>
+                <a href="#skills" class="text-gray-600 hover:sun-yellow transition duration-300">Expertise</a>
+                <a href="#experience" class="text-gray-600 hover:sun-yellow transition duration-300">Experience</a>
+                <a href="#projects" class="text-gray-600 hover:sun-yellow transition duration-300">Projects</a>
+                <a href="#contact" class="bg-sun-yellow-bg text-white hover:bg-yellow-500 font-semibold px-4 py-2 rounded-lg transition duration-300 shadow-md">Contact</a>
+            </div>
+            <div class="md:hidden">
+                 <button id="mobile-menu-button" class="text-gray-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+             <a href="#about" class="block text-gray-600 hover:sun-yellow transition duration-300">About</a>
+             <a href="#skills" class="block text-gray-600 hover:sun-yellow transition duration-300">Expertise</a>
+             <a href="#experience" class="block text-gray-600 hover:sun-yellow transition duration-300">Experience</a>
+             <a href="#projects" class="block text-gray-600 hover:sun-yellow transition duration-300">Projects</a>
+             <a href="#contact" class="block bg-sun-yellow-bg text-white hover:bg-yellow-500 font-semibold px-4 py-2 rounded-lg transition duration-300 shadow-md mt-2 text-center">Contact</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="bg-white py-20 md:py-32">
+            <div class="container mx-auto px-6 grid md:grid-cols-2 gap-12 items-center">
+                <div class="text-center md:text-left">
+                    <h1 class="text-4xl md:text-5xl font-bold sun-blue leading-tight">Kumar Shubham</h1>
+                    <p class="text-xl font-semibold text-gray-700 mt-2">Specialist – Business & Systems Analysis</p>
+                    <p class="mt-4 text-gray-600 max-w-lg mx-auto md:mx-0">
+                        Bridging the gap between business needs and technology in the Insurance and IT domain. Passionate about leveraging Agile and Generative AI to drive innovation.
+                    </p>
+                    <div class="mt-6 border-l-4 border-yellow-400 bg-yellow-50 p-4 rounded-r-lg max-w-lg mx-auto md:mx-0">
+                        <div class="flex items-center">
+                            <div class="flex-shrink-0">
+                                <i data-lucide="sparkles" class="h-6 w-6 sun-yellow"></i>
+                            </div>
+                            <div class="ml-3">
+                                <p class="text-sm text-gray-700">
+                                    <strong>Crafted by AI:</strong> This portfolio was created 100% by GenAI from a detailed prompt, with no coding experience required.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="mt-8 flex justify-center md:justify-start space-x-4">
+                        <a href="#projects" class="bg-sun-blue-bg text-white font-semibold px-6 py-3 rounded-lg hover:bg-blue-800 transition duration-300 shadow-lg">View My Work</a>
+                        <a href="https://linkedin.com/in/kumarshubham524" target="_blank" class="bg-gray-200 text-gray-800 font-semibold px-6 py-3 rounded-lg hover:bg-gray-300 transition duration-300 shadow-lg">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="relative">
+                    <div class="absolute inset-0 bg-yellow-300 rounded-full blur-3xl opacity-30"></div>
+                     <img src="https://placehold.co/400x400/0033A0/FFFFFF?text=KS" alt="Kumar Shubham" class="relative rounded-full mx-auto shadow-2xl border-8 border-white">
+                </div>
+            </div>
+        </section>
+        
+        <!-- About Me Section -->
+        <section id="about" class="py-20">
+            <div class="container mx-auto px-6 text-center">
+                <h2 class="text-3xl font-bold text-center section-title sun-blue">About Me</h2>
+                <div class="mt-12 grid md:grid-cols-5 gap-12 items-center">
+                    <div class="md:col-span-2">
+                        <img src="https://placehold.co/300x300/0033A0/FDB813?text=Bio" alt="About Me Graphic" class="rounded-lg shadow-xl mx-auto">
+                    </div>
+                    <div class="md:col-span-3 text-left">
+                         <p class="text-gray-600 leading-relaxed">
+                            As a Business & Systems Analyst with over 8 years of comprehensive experience rooted in the insurance and financial technology sectors, I thrive on transforming complex business challenges into streamlined, effective technology solutions. My expertise spans the full analysis lifecycle—from leading dynamic requirement elicitation workshops and conducting deep-dive process analysis to meticulously authoring over 100 detailed user stories in JIRA.
+                        </p>
+                        <p class="mt-4 text-gray-600 leading-relaxed">
+                            I serve as an expert liaison, ensuring seamless communication between business stakeholders and technical teams. By leveraging Agile methodologies and embracing the power of Generative AI, I am dedicated to designing and delivering high-value solutions that not only enhance operational efficiency but also align perfectly with strategic business goals.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Key Skills Section -->
+        <section id="skills" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center section-title sun-blue">My Expertise</h2>
+                <div class="mt-12 grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-8 text-center">
+                    <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition-transform duration-300">
+                        <i data-lucide="file-text" class="mx-auto h-12 w-12 sun-yellow"></i>
+                        <h3 class="font-semibold mt-4">Business Analysis</h3>
+                        <p class="text-sm text-gray-500 mt-1">BRD, FRD, Elicitation</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition-transform duration-300">
+                        <i data-lucide="fast-forward" class="mx-auto h-12 w-12 sun-yellow"></i>
+                        <h3 class="font-semibold mt-4">Agile Delivery</h3>
+                        <p class="text-sm text-gray-500 mt-1">User Stories, Epics</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition-transform duration-300">
+                        <i data-lucide="layout-template" class="mx-auto h-12 w-12 sun-yellow"></i>
+                        <h3 class="font-semibold mt-4">Modeling & Design</h3>
+                        <p class="text-sm text-gray-500 mt-1">Wireframes, Mockups</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition-transform duration-300">
+                        <i data-lucide="cpu" class="mx-auto h-12 w-12 sun-yellow"></i>
+                        <h3 class="font-semibold mt-4">Tools & Platforms</h3>
+                        <p class="text-sm text-gray-500 mt-1">JIRA, Confluence, GenAI</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition-transform duration-300">
+                        <i data-lucide="users" class="mx-auto h-12 w-12 sun-yellow"></i>
+                        <h3 class="font-semibold mt-4">Collaboration</h3>
+                        <p class="text-sm text-gray-500 mt-1">Stakeholder Mgt.</p>
+                    </div>
+                    <div class="p-6 bg-gray-50 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 transition-transform duration-300">
+                        <i data-lucide="briefcase" class="mx-auto h-12 w-12 sun-yellow"></i>
+                        <h3 class="font-semibold mt-4">Domain Expertise</h3>
+                        <p class="text-sm text-gray-500 mt-1">PAS, GRS</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Professional Experience Section -->
+        <section id="experience" class="py-20">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center section-title sun-blue">My Journey at Sun Life Financials</h2>
+                <div class="mt-16 relative">
+                    <div class="timeline">
+                        <div class="timeline-item">
+                             <div class="timeline-dot"></div>
+                            <div class="p-6 bg-white rounded-lg shadow-lg border-l-4 border-yellow-400">
+                                <p class="text-sm text-gray-500">Jun 2024 – Present</p>
+                                <h3 class="text-xl font-bold sun-blue mt-1">Specialist – Business & Systems Analysis</h3>
+                                <ul class="mt-3 list-disc list-inside text-gray-600 text-sm space-y-2">
+                                    <li>Leads requirement elicitation workshops and authors BRDs/FRDs.</li>
+                                    <li>Translates business needs into 100+ detailed epics and user stories in JIRA.</li>
+                                    <li>Manages and prioritizes the product backlog in partnership with Product Owners.</li>
+                                    <li>Acts as the key liaison between business and technical teams.</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="timeline-item">
+                            <div class="timeline-dot"></div>
+                            <div class="p-6 bg-white rounded-lg shadow-lg border-r-4 border-yellow-400 md:border-r-0 md:border-l-4">
+                                <p class="text-sm text-gray-500">Oct 2021 – May 2024</p>
+                                <h3 class="text-xl font-bold sun-blue mt-1">Subject Matter Expert (SME)</h3>
+                                 <ul class="mt-3 list-disc list-inside text-gray-600 text-sm space-y-2">
+                                    <li>Acted as domain lead for Group Retirement Services.</li>
+                                    <li>Partnered on digital transformation projects, including PEGA workflow automation.</li>
+                                    <li>Led workshops to re-engineer retirement processes.</li>
+                                    <li>Mentored and supported a team of 10–15, driving SLA adherence.</li>
+                                </ul>
+                            </div>
+                        </div>
+                         <div class="timeline-item">
+                             <div class="timeline-dot"></div>
+                            <div class="p-6 bg-white rounded-lg shadow-lg border-l-4 border-yellow-400">
+                                <p class="text-sm text-gray-500">Jun 2017 – Sep 2021</p>
+                                <h3 class="text-xl font-bold sun-blue mt-1">Process / Senior Process Associate</h3>
+                                 <ul class="mt-3 list-disc list-inside text-gray-600 text-sm space-y-2">
+                                    <li>Managed financial data for retirement member accounts.</li>
+                                    <li>Executed settlements, withdrawals, and plan amendments.</li>
+                                    <li>Collaborated with internal teams to resolve data discrepancies.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 bg-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center section-title sun-blue">Signature Projects</h2>
+                <div class="mt-12 grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold sun-blue">Not-in-Good-Order Request Reduction</h3>
+                            <p class="mt-2 text-gray-600 text-sm">Led a Lean Six Sigma DMAIC initiative to streamline processes, resulting in a 30% reduction in not-in-good-order requests by introducing new validation controls.</p>
+                            <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="bg-yellow-200 text-yellow-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">Process Analysis</span>
+                                <span class="bg-blue-200 text-blue-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">Root Cause ID</span>
+                            </div>
+                        </div>
+                    </div>
+                     <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold sun-blue">Tool Migration: Mainframe to Salesforce</h3>
+                            <p class="mt-2 text-gray-600 text-sm">Provided crucial SME support for migrating complex asset rules from a legacy Mainframe system to Salesforce, ensuring a smooth and accurate transition.</p>
+                             <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="bg-green-200 text-green-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">SME Support</span>
+                                <span class="bg-blue-200 text-blue-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">Requirement Analysis</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 rounded-lg shadow-lg overflow-hidden transform hover:scale-105 transition-transform duration-300">
+                        <div class="p-6">
+                            <h3 class="text-xl font-bold sun-blue">Pre-termination Member Enrollment</h3>
+                            <p class="mt-2 text-gray-600 text-sm">Conducted AS-IS/TO-BE analysis and authored user stories to develop a new feature enabling members to enroll in employer retirement plans before termination.</p>
+                             <div class="mt-4 flex flex-wrap gap-2">
+                                <span class="bg-yellow-200 text-yellow-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">AS-IS / TO-BE</span>
+                                <span class="bg-blue-200 text-blue-800 text-xs font-semibold mr-2 px-2.5 py-0.5 rounded-full">User Story Authoring</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Achievements -->
+        <section id="certifications" class="py-20">
+            <div class="container mx-auto px-6">
+                 <h2 class="text-3xl font-bold text-center section-title sun-blue">Certifications & Recognition</h2>
+                 <div class="mt-12 grid md:grid-cols-2 gap-12">
+                     <div>
+                         <h3 class="text-2xl font-semibold text-center mb-6 sun-blue">Certifications</h3>
+                         <div class="space-y-4">
+                             <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="award" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Agile Business Analyst (IIBA-aligned)</span></div>
+                             <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="award" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Six Sigma Green Belt (DMAIC)</span></div>
+                             <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="award" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Generative AI Foundation</span></div>
+                              <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="award" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Postman API Fundamentals Student Expert</span></div>
+                         </div>
+                     </div>
+                     <div>
+                         <h3 class="text-2xl font-semibold text-center mb-6 sun-blue">Achievements</h3>
+                         <div class="space-y-4">
+                              <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="star" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Received 12+ stakeholder commendations</span></div>
+                              <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="trophy" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Winner: "Innovation Month" idea competition</span></div>
+                              <div class="flex items-center p-4 bg-white rounded-lg shadow-md"><i data-lucide="trophy" class="w-6 h-6 mr-4 text-yellow-500"></i><span>Winner: "GenAI Use Case Challenge"</span></div>
+                         </div>
+                     </div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="py-20 bg-white">
+            <div class="container mx-auto px-6 text-center">
+                 <h2 class="text-3xl font-bold text-center section-title sun-blue">Education</h2>
+                 <div class="mt-12 flex flex-col md:flex-row justify-center items-center gap-12">
+                     <div class="text-center">
+                        <i data-lucide="graduation-cap" class="w-16 h-16 mx-auto sun-yellow"></i>
+                        <h3 class="text-xl font-semibold mt-4">MCA in AI & ML (Pursuing)</h3>
+                        <p class="text-gray-500">Lovely Professional University</p>
+                     </div>
+                     <div class="text-center">
+                        <i data-lucide="school" class="w-16 h-16 mx-auto sun-yellow"></i>
+                        <h3 class="text-xl font-semibold mt-4">Bachelor of Science</h3>
+                        <p class="text-gray-500">DBSDD College, Jai Prakash University</p>
+                     </div>
+                 </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 sun-blue-bg text-white">
+            <div class="container mx-auto px-6">
+                <h2 class="text-3xl font-bold text-center section-title text-white">Let's Connect</h2>
+                <div class="mt-12 max-w-lg mx-auto text-center">
+                    <p>I'm always open to discussing new projects, creative ideas, or opportunities to be part of an ambitious vision. Feel free to reach out.</p>
+                    <div class="flex justify-center space-x-8 mt-8 text-sm">
+                        <a href="mailto:Shubhampandey524@gmail.com" class="flex flex-col items-center hover:text-yellow-300 transition-colors">
+                            <i data-lucide="mail" class="w-8 h-8"></i>
+                            <span>Email</span>
+                        </a>
+                         <a href="https://linkedin.com/in/kumarshubham524" target="_blank" class="flex flex-col items-center hover:text-yellow-300 transition-colors">
+                            <i data-lucide="linkedin" class="w-8 h-8"></i>
+                            <span>LinkedIn</span>
+                        </a>
+                         <a href="tel:+918084878070" class="flex flex-col items-center hover:text-yellow-300 transition-colors">
+                            <i data-lucide="phone" class="w-8 h-8"></i>
+                            <span>Phone</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-gray-800 text-white py-6">
+        <div class="container mx-auto px-6 text-center text-sm">
+            <p>&copy; 2025 Kumar Shubham. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        lucide.createIcons();
+
+        // Mobile menu toggle
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        mobileMenuButton.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+        
+        // Close mobile menu on link click
+        document.querySelectorAll('#mobile-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                 mobileMenu.classList.add('hidden');
+            })
+        })
+    </script>
+</body>
+</html>
+
